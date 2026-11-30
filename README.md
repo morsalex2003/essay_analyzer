@@ -202,8 +202,8 @@ regression, fixed threshold 0.5, no feature selection or tuning.
 These numbers come from data that also informed method development and from
 only two pseudonymized students. They are not evidence of generalization. A
 student-level split of the CELL corpus (seed 20260824; 393 development and 98
-untouched holdout students) was frozen for future work; the holdout has not
-been opened.
+holdout students) was frozen before any error inspection; the holdout was
+later evaluated in three pre-registered batches (see below).
 
 **Development set for Reliability ML v2.** Dataset v1 and the labelled CELL
 pilot are frozen together as `reliability_development_v1`: 37 students, 63
@@ -330,8 +330,9 @@ untouched CELL holdout students remain.
 **Reference annotations.** Existing sentence-level reliability labels are
 provisional model-assisted reference annotations, not independent human gold.
 
-Detailed decisions and their reasons are recorded in
-[PROJECT_HISTORY.md](PROJECT_HISTORY.md).
+A summary of the method and results is in the
+[technical report](docs/technical_report.md). Detailed decisions and their
+reasons are recorded in [PROJECT_HISTORY.md](PROJECT_HISTORY.md).
 
 ## Limitations
 
