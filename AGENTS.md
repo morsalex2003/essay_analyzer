@@ -81,6 +81,8 @@ After changing analysis logic:
   hook (`scripts/hooks/pre-commit`) refuses them and must not be bypassed.
 - Keep changes focused on the requested task.
 - Do not push or commit unless explicitly asked.
+- Do not add AI attribution trailers (`Co-Authored-By`, `Claude-Session`,
+  "Generated with") to commit messages or pull request descriptions.
 - Before committing, summarize the changes.
 - Before committing changes to `src/`, `scripts/`, `tests/`, or evaluation
   plans and protocols (`*_plan.json`, `split_v1.json`,

@@ -9,5 +9,10 @@
       "Bash(git config core.hooksPath *)",
       "Bash(git config --unset core.hooksPath*)"
     ]
+  },
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
   }
 }
