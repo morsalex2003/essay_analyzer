@@ -168,7 +168,8 @@ identifiers.
 
 **Development data.** Dataset v1 contains 232 labelled sentences from 28
 essays by two pseudonymized students. The second source is the CELL corpus,
-a public learner corpus of academic essays written by university students
+a public learner corpus of academic essay assignments written by
+undergraduates at the Open University of Hong Kong between 2018 and 2020
 (Leung, Chow & Ge, 2022). The local inventory has 2,857 essays from 491
 students; only the essay body (`Intro + Body + Conclusion`) is used, with
 HTML unescaped and no language correction. The development set used for the
@@ -342,6 +343,8 @@ The next steps are:
 - Leung, C. H. D., Chow, M. Y. V., & Ge, H. (2022). The Chinese and English
   Learner Language Corpus (CELL Corpus). Mendeley Data, V2.
   doi:10.17632/gs4ppd7sz3.2
+- Leung, C. H. D., Chow, M. Y. V., & Ge, H. (2022). A learner corpus is born
+  this way: From raw data to processed dataset. *Data in Brief*, 44, 108527.
 - McNemar, Q. (1947). Note on the sampling error of the difference between
   correlated proportions or percentages. *Psychometrika*, 12(2), 153–157.
 - Octanove Labs. Octanove Vocabulary Profile C1/C2, version 1.0. CC BY-SA 4.0.

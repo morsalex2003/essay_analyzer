@@ -393,6 +393,25 @@ Two further guards cover mistakes that `.gitignore` cannot stop:
   `core.hooksPath`. `.claude/agents/reviewer.md` defines a read-only
   reviewer subagent for a check before committing.
 
+## CELL corpus attribution
+
+Syntax reliability development and holdout data come from the Chinese and
+English Learner Language Corpus (CELL Corpus), compiled at the Open
+University of Hong Kong (now Hong Kong Metropolitan University) from
+academic essay assignments written by undergraduate students:
+
+- Leung, C. H. D., Chow, M. Y. V., & Ge, H. (2022). The Chinese and English
+  Learner Language Corpus (CELL Corpus). Mendeley Data, V2.
+  [doi:10.17632/gs4ppd7sz3.2](https://doi.org/10.17632/gs4ppd7sz3.2)
+- Leung, C. H. D., Chow, M. Y. V., & Ge, H. (2022). A learner corpus is born
+  this way: From raw data to processed dataset. *Data in Brief*, 44, 108527.
+  [doi:10.1016/j.dib.2022.108527](https://doi.org/10.1016/j.dib.2022.108527)
+
+The Mendeley Data record lists the dataset under CC BY 4.0. This repository
+does not redistribute any CELL text: only the text-free student split and
+aggregate evaluation reports are tracked, and the corpus must be obtained
+from its source.
+
 ## CEFR vocabulary data attribution
 
 The project includes the CEFR-J Wordlist Version 1.5, compiled by Yukio Tono
