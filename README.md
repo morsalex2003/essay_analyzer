@@ -108,14 +108,22 @@ One spaCy `Doc` is created per text and reused by every component.
 Requires Python 3.14.
 
 ```text
+git clone https://github.com/morsalex2003/essay_analyzer.git
+cd essay_analyzer
 python3.14 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -m spacy download en_core_web_sm
-git config core.hooksPath scripts/hooks
 ```
 
-The last line enables the pre-commit hook that refuses commits of private
-learner data (see [Data and privacy](#data-and-privacy)).
+`requirements.txt` pins spaCy 3.8.13 and the `en_core_web_sm` 3.8.0 model.
+All reported results depend on this exact model version, so do not replace it
+with `spacy download`, which installs the newest compatible release.
+
+If you plan to commit, also enable the pre-commit hook that refuses commits
+of private learner data (see [Data and privacy](#data-and-privacy)):
+
+```text
+git config core.hooksPath scripts/hooks
+```
 
 The optional transformer reliability check needs a further, large install
 (torch and `en_core_web_trf`):
